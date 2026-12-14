@@ -25,4 +25,4 @@ Started setting up Node.js for my full stack development learning.
 
 Both commands displayed the version numbers successfully.
 
-**Node.js installation completed!** Ready to start learning Node.js basics. 🌱
+**Node.js installation completed!**
