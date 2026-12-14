@@ -1,28 +1,23 @@
-
 # Week 01 - Getting Started
 
-This is my first week of starting the full stack development journey.
+Welcome to Week 01 of my Full Stack Development journey.
 
-I spent this week setting up my system and installing the required Frameworks.
+This week, I focused on setting up my development environment and installing the required technologies.
 
-### What I did this week
+## Installation Guides
 
-- Installed Node.js and checked its version using CMD.
-- Installed MongoDB and explored its basic setup.
-- Installed Express.js using npm.
-- Installed Angular CLI and created my first Angular sample project.
--  Installed React and explored its setup.
+Click on the links below to view the installation documentation.
 
-### Technologies installed
+- [Node.js Installation](./nodejs_installation.md)
+- [MongoDB Installation](./mongodb_installation.md)
+- [Express.js Installation](./expressjs_installation)
+- [Angular Installation](./angular_installation.md)
+- [React.js Installation](./react_installation.md)
 
-- Node.js
-- MongoDB
-- Express.js
-- React.js
-- Angular
+## Week 01 Overview
 
-### What I understood
+- System setup and configuration
+- Installation of required frameworks and technologies
+- Exploring basic setup and installation commands
 
-I got a basic idea of what these technologies are used for and how to install them. I also explored their official websites and tried executing the installation commands in CMD.
-
-**Week 01 completed. Just getting started!**
+**Week 01 Completed. Just Getting Started!**
