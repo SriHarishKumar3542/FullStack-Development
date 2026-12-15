@@ -1,7 +1,8 @@
 
 # FullStack-Development-Journal
 
-My Full Stack Development learning journey starts here. Documenting what I learn, practice and build along the way.
+My Full Stack Development learning journey starts here. 
+Documenting what I learn, practice and build along the way.
 
 ## 📚 Learning Log
 
