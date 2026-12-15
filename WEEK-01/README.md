@@ -1,4 +1,4 @@
-# Week 01 - Getting Started
+# Week 01
 
 Welcome to Week 01 of my Full Stack Development journey.
 
@@ -20,4 +20,5 @@ Click on the links below to view the installation documentation.
 - Installation of required frameworks and technologies
 - Exploring basic setup and installation commands
 
-**Week 01 Completed. Just Getting Started!**
+**Week 01 Completed. 
+Just Getting Started!**
