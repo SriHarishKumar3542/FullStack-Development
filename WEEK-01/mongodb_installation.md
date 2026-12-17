@@ -24,4 +24,4 @@ Started setting up MongoDB for my full stack development learning.
    mongosh --version
    ```
 
-**MongoDB installation completed!**
+**MongoDB installation completed.**
